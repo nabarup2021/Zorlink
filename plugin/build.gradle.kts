@@ -39,6 +39,7 @@ dependencies {
 
 tasks {
 	jar {
+		duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 		dependsOn(":main:jar", ":protocol:jar", ":protocol:jvmJar", ":youtube-common:jar", ":youtube-v2:jar")
 		from(zipTree(project(":protocol").layout.buildDirectory.file("libs/zorlink-protocol-jvm-${project.version}.jar")))
 	}
