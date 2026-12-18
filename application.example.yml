@@ -1,0 +1,87 @@
+lavalink:
+  pluginsDir: ./plugins
+  server:
+    sources:
+      youtube: false
+      bandcamp: true
+      twitch: true
+      vimeo: true
+      http: true
+      local: true
+      soundcloud: false
+
+plugins:
+  zorlink:
+    webhook:
+      enabled: true
+      url: "https://discord.com/api/webhooks/ID/TOKEN"
+      username: ZORLINK
+      avatarUrl: ""
+      minLevel: WARN
+      startupEmbed: true
+      flushIntervalMs: 3000
+      dedupeWindowSec: 60
+      maxStackChars: 900
+  pulselink:
+    providers:
+      - ytsearch:"%ISRC%"
+      - ytmsearch:%QUERY%
+      - ytsearch:%QUERY%
+    sources:
+      spotify: true
+      applemusic: true
+      deezer: true
+      yandexmusic: true
+      vkmusic: false
+      tidal: true
+      jiosaavn: true
+      audiomack: false
+      gaana: true
+      pandora: false
+      flowerytts: false
+      soundcloud: true
+    soundcloud:
+      searchLimit: 10
+      userTrackLimit: 25
+      ffmpegPath: ffmpeg
+  youtube: false
+    pandora:
+      searchLimit: 6
+  youtube:
+    enabled: true
+    allowSearch: true
+    allowDirectVideoIds: true
+    allowDirectPlaylistIds: true
+    clients:
+      - MUSIC
+      - ANDROID_VR
+      - TV
+      - WEBEMBEDDED
+      - WEB
+    oauth:
+      enabled: true
+      tv:
+        refreshToken: ""
+        skipInitialization: false
+    remotePot:
+      url: http://de-01.rrhosting.eu:7701
+      password: ""
+    remoteCipher:
+      enabled: true
+      url: https://zoripher.vercel.app
+      password: ""
+      userAgent: ZORLINK
+  dunctebot:
+    sources:
+      tiktok: true
+      reddit: true
+      mixcloud: true
+      ocremix: true
+      clypit: true
+      getyarn: true
+      pixeldrain: true
+      pornhub: true
+      soundgasm: true
+      tts: true
+      elgato: true
+    ttsLanguage: en-IN

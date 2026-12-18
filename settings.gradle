@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+
+        maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = "ZORLINK"
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+
+include(":main")
+include(":plugin")
+include(":protocol")
+include(":youtube-common")
+include(":youtube-v2")
